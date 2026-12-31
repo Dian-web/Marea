@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="notif_text_primary">#10201D</color>
+    <color name="notif_text_secondary">#4A5A57</color>
+    <color name="notif_on_primary">#FFFFFF</color>
+    <color name="notif_progress_track">#D8E2DF</color>
+    <color name="notif_teal">#1B7A63</color>
+    <color name="notif_teal_soft">#146653</color>
+    <color name="notif_copper">#B05E24</color>
+    <color name="notif_copper_soft">#96501E</color>
+    <color name="notif_tenso">#C22E42</color>
+    <color name="notif_tenso_soft">#A82638</color>
+    <color name="notif_obsidiana">#4E6079</color>
+    <color name="notif_obsidiana_soft">#42536A</color>
+</resources>
